@@ -16,7 +16,7 @@ const included = [
     text: "Escrita por mim, do zero, sobre o seu caso específico: nada de modelo pronto ou texto reaproveitado.",
   },
   {
-    title: "As 6 partes do seu padrão",
+    title: "As 6 partes da sua leitura",
     text: "Padrão, papel, gatilho, função, custo e por onde começar, nessa ordem, porque é assim que faz sentido clinicamente.",
   },
   {
@@ -32,7 +32,7 @@ const included = [
 const leituraItems = [
   "Questionário completo de 7 etapas",
   "Leitura escrita de 1.400 a 2.000 palavras",
-  "As 6 partes, com os 3 movimentos práticos",
+  "Leitura em 6 partes, com os 3 movimentos práticos",
   "Entrega em até 48h, e-mail e link privado",
 ];
 

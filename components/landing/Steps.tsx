@@ -10,7 +10,7 @@ const steps = [
   {
     n: "2",
     title: "Responde o questionário",
-    text: "As sete etapas destravam na hora. Cerca de 12 minutos para responder com calma. Dá para pausar e retomar.",
+    text: "As sete etapas do questionário destravam na hora. Cerca de 12 minutos para responder com calma. Dá para pausar e retomar.",
   },
   {
     n: "3",

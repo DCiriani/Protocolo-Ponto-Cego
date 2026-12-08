@@ -20,10 +20,10 @@ export default function Method() {
           mais de uma década de prática clínica.
         </h2>
         <p className={styles.lede} data-reveal>
-          Você responde a sete etapas construídas a partir dessa metodologia: não
-          são perguntas sobre como você se define, são situações, e você diz o que
-          faria. Eu leio pessoalmente cada resposta e escrevo, do zero, uma
-          análise sobre o seu caso específico,{" "}
+          Você responde a um questionário de sete etapas: não são perguntas
+          sobre como você se define, são situações, e você diz o que faria. A
+          partir dessas respostas, eu leio pessoalmente cada uma e escrevo, do
+          zero, sua leitura em seis partes, sobre o seu caso específico,{" "}
           <b>seguindo a mesma estrutura clínica que uso desde que criei o método.</b>
         </p>
 
@@ -37,7 +37,7 @@ export default function Method() {
         </div>
 
         <blockquote className={styles.quote} data-reveal>
-          “Toda vez que alguém me manda as sete respostas, eu não procuro o que a
+          “Toda vez que alguém me manda as respostas do questionário, eu não procuro o que a
           pessoa fez de errado. Procuro o que ela repete sem perceber. É isso que
           eu escrevo de volta.”
           <cite>Diego Ciriani, CRP 04/44668</cite>

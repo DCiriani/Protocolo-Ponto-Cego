@@ -39,11 +39,11 @@ export default function Parts() {
     <section className={styles.section}>
       <div className={tokens.wrap}>
         <div className={tokens.eyebrow} data-reveal>
-          O que vem escrito
+          O que vem escrito na sua leitura
         </div>
         <h2 className={styles.title} data-reveal>
-          Seis partes. Nessa ordem. Sobre o seu caso, não um resumo genérico de
-          três linhas.
+          Sua leitura tem seis partes. Nessa ordem. Sobre o seu caso, não um
+          resumo genérico de três linhas.
         </h2>
         <div className={styles.grid}>
           {parts.map((part) => (
