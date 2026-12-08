@@ -61,10 +61,10 @@ const questions: Question[] = [
     prompt:
       "Pensando na relação atual (ou na mais recente, se você não está em um relacionamento), quando o clima começa a piorar, o que você faz primeiro?",
     options: [
-      { value: "A", label: "Tento resolver na hora: pergunto, cobro explicação, corro atrás, mesmo que desgaste" },
-      { value: "B", label: "Já considero terminar antes que a situação piore mais" },
       { value: "C", label: "Espero a outra pessoa se posicionar antes de agir" },
+      { value: "A", label: "Tento resolver na hora: pergunto, cobro explicação, corro atrás, mesmo que desgaste" },
       { value: "D", label: "Reviso tudo o que fiz de errado antes de considerar a parte do outro" },
+      { value: "B", label: "Já considero terminar antes que a situação piore mais" },
     ],
   },
   {
@@ -72,32 +72,30 @@ const questions: Question[] = [
     prompt:
       "Nas brigas mais recentes, ou nas últimas tentativas de relacionamento que não foram adiante, qual reação é mais sua?",
     options: [
-      { value: "A", label: "Insisto até resolver, mesmo que a conversa se estenda por horas" },
       { value: "B", label: "Saio, corto contato por um tempo, às vezes por dias" },
-      { value: "C", label: "Concordo na hora para encerrar o desconforto, mesmo sem concordar de verdade" },
       { value: "D", label: "Guardo o que sinto e só falo (se falar) muito tempo depois" },
+      { value: "A", label: "Insisto até resolver, mesmo que a conversa se estenda por horas" },
+      { value: "C", label: "Concordo na hora para encerrar o desconforto, mesmo sem concordar de verdade" },
     ],
   },
   {
     name: "p3",
-    prompt:
-      "Olhando para as suas últimas relações, ou para a atual, se ela está perto do fim, o que mais se repete?",
+    prompt: "Quando você tenta falar do que te machucou, o que costuma acontecer?",
     options: [
-      { value: "A", label: "Eu dei mais do que recebi, e demorei a perceber isso" },
-      { value: "B", label: "Eu me envolvi rápido demais e me arrependi depois" },
-      { value: "C", label: "Escolhi alguém menos disponível do que eu" },
-      { value: "D", label: "Terminei (ou quis terminar) antes que a outra pessoa terminasse comigo" },
+      { value: "C", label: "Acabo pedindo desculpa para o clima melhorar" },
+      { value: "D", label: "Guardo o que senti e fico remoendo depois" },
+      { value: "A", label: "Explico de novo, de vários jeitos, até a pessoa entender" },
+      { value: "B", label: "Desisto da conversa e penso em sair da relação" },
     ],
   },
   {
     name: "p4",
-    prompt:
-      'Se alguém dissesse "você sempre repete esse padrão nos seus relacionamentos", qual seria sua primeira reação?',
+    prompt: 'Depois de uma briga que "se resolveu", o que fica em você?',
     options: [
-      { value: "A", label: '"Eu sei, mas não sei como agir diferente"' },
-      { value: "B", label: '"Talvez, mas cada relação foi diferente"' },
-      { value: "C", label: 'Defesa imediata: "não é bem assim"' },
-      { value: "D", label: 'Curiosidade genuína: "me mostra onde"' },
+      { value: "D", label: "Medo de acontecer de novo, revisando tudo o que fiz" },
+      { value: "B", label: "Vontade de ir embora antes da próxima briga" },
+      { value: "A", label: "Alívio por ter conseguido manter a relação de pé" },
+      { value: "C", label: "A sensação de que cedi de novo e o assunto ficou sem solução" },
     ],
   },
 ];
