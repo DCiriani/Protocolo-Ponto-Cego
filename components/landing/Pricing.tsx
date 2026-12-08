@@ -4,7 +4,7 @@ import { PONTO20_CODE } from "@/lib/promotions";
 
 const included = [
   {
-    title: "Um questionário clínico de 7 etapas",
+    title: "Um questionário clínico",
     text: "Construído a partir de casos reais da minha prática, não de perguntas genéricas de teste online.",
   },
   {
@@ -30,7 +30,7 @@ const included = [
 ];
 
 const leituraItems = [
-  "Questionário completo de 7 etapas",
+  "Questionário completo, de cerca de 12 minutos",
   "Leitura escrita de 1.400 a 2.000 palavras",
   "Leitura em 6 partes, com os 3 movimentos práticos",
   "Entrega em até 48h, e-mail e link privado",

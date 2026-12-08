@@ -20,7 +20,7 @@ export default function Method() {
           mais de uma década de prática clínica.
         </h2>
         <p className={styles.lede} data-reveal>
-          Você responde a um questionário de sete etapas: não são perguntas
+          Você responde a um questionário: não são perguntas
           sobre como você se define, são situações, e você diz o que faria. A
           partir dessas respostas, eu leio pessoalmente cada uma e escrevo, do
           zero, sua leitura em seis partes, sobre o seu caso específico,{" "}
