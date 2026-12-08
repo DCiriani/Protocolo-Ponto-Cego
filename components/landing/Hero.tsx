@@ -10,19 +10,19 @@ export default function Hero({ promoActive = false }: HeroProps) {
     <section className={styles.hero} id="inicio">
       <div className={tokens.wrap}>
         <div className={tokens.eyebrow} data-reveal>
-          Medo de ficar sozinho. Traição que ainda dói. Isso também é padrão.
+          Análise Ponto Cego
         </div>
         <h1 className={styles.title} data-reveal>
-          Existe um padrão nos seus relacionamentos que{" "}
-          <em>você não consegue ver sozinho.</em>
+          Você sempre termina pedindo desculpa por{" "}
+          <em>algo que te machucou?</em>
         </h1>
         <p className={styles.lead} data-reveal>
-          A relação que você sabota antes de dar certo. O ciclo que se repete com
-          pessoas diferentes. Isso não é falta de sorte. É um padrão, e padrão
-          pode ser identificado, entendido e mudado.
+          Na Análise Ponto Cego, eu leio suas respostas e escrevo,
+          pessoalmente, qual padrão se repete nos seus relacionamentos, por que
+          ele acontece e por onde começar a sair dele.
         </p>
         <a href="#planos" className={`${styles.btn} ${styles.big}`} data-reveal>
-          Descobrir meu padrão
+          Quero minha leitura
           <svg
             width="18"
             height="18"
@@ -41,7 +41,8 @@ export default function Hero({ promoActive = false }: HeroProps) {
             </>
           ) : (
             <>
-              A partir de <b>R$147</b> · pagamento único · entrega em até 48h
+              <b>R$ 147</b> · pagamento único · questionário de 12 minutos ·
+              leitura individual em até 48h
             </>
           )}
         </div>
@@ -53,7 +54,7 @@ export default function Hero({ promoActive = false }: HeroProps) {
             <Check /> Escrita por mim, sem IA
           </span>
           <span>
-            <Check /> Entrega em até 48h
+            <Check /> 1.400 a 2.000 palavras
           </span>
         </div>
       </div>
