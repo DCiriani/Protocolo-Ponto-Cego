@@ -10,37 +10,33 @@ const profileIntros: Record<Letter, string> = {
   A: "Você está em um relacionamento e, de modo geral, as coisas vão bem. Ainda assim, este padrão específico continua se repetindo.",
   B: "Você está em um relacionamento que já chegou perto do limite. Este padrão costuma aparecer justamente nesses momentos.",
   C: "Você está em um relacionamento, mas sente uma solidão dentro dele. Este padrão pode ajudar a entender por quê.",
-  D: "Você está solteiro(a) e as relações não avançam ou se repetem do mesmo jeito. Este padrão aparece com frequência nesse cenário.",
+  D: "Você não está em um relacionamento e as relações não avançam ou se repetem do mesmo jeito. Este padrão aparece com frequência nesse cenário.",
 };
 
 const results: Record<
   Letter,
-  { tag: string; title: string; text: string; question: string }
+  { title: string; text: string; question: string }
 > = {
   A: {
-    tag: "Predominância A",
-    title: "Padrão de sustentação excessiva",
-    text: "Você parece assumir muito rápido a responsabilidade de manter a relação funcionando. Quando percebe distância, conflito ou risco de perder o vínculo, tende a conversar mais, insistir mais, correr atrás e tentar consertar o que está acontecendo. O ponto cego pode estar menos no quanto você ama e mais no que teme descobrir se parar de sustentar tudo sozinho.",
+    title: "Você tenta sustentar tudo para a relação não cair",
+    text: "Você parece assumir muito rápido a responsabilidade de manter a relação funcionando. Quando percebe distância, conflito ou risco de perder o vínculo, tende a conversar mais, insistir mais, correr atrás e tentar consertar o que está acontecendo. O ponto cego pode estar menos no quanto você ama e mais no que teme descobrir se parar de sustentar tudo sem ajuda.",
     question:
       "O que você acredita que aconteceria se, pela primeira vez, você não corresse atrás?",
   },
   B: {
-    tag: "Predominância B",
-    title: "Padrão de saída antecipada",
-    text: "Você parece se proteger tentando sair antes que a situação saia do seu controle. Quando o vínculo fica incerto, se afastar, cortar contato ou pensar em terminar pode devolver uma sensação de controle. Às vezes isso parece clareza ou independência, mas também pode ser uma forma de evitar a possibilidade de ser deixado primeiro.",
+    title: "Você tenta sair antes que a outra pessoa saia",
+    text: "Você parece se proteger tentando sair antes que a situação saia do seu controle. Quando o vínculo fica incerto, se afastar, cortar contato ou pensar em terminar pode devolver uma sensação de controle. Às vezes isso parece clareza ou independência, mas também pode ser uma forma de evitar a possibilidade de a outra pessoa sair primeiro.",
     question:
       "Você está indo embora porque realmente quer sair ou porque precisa sair antes que possam te deixar?",
   },
   C: {
-    tag: "Predominância C",
-    title: "Padrão de espera e concessão",
+    title: "Você espera e cede para evitar o desconforto",
     text: "Você tende a esperar sinais do outro antes de se posicionar e a ceder para diminuir o desconforto de uma discussão. Isso pode parecer cautela, paciência ou capacidade de adaptação. Mas, aos poucos, sua vontade pode começar a entrar na relação só depois que você sente que existe espaço ou segurança para ela.",
     question:
       "Quanto das suas escolhas só acontece depois que você sente que tem permissão, segurança ou confirmação do outro?",
   },
   D: {
-    tag: "Predominância D",
-    title: "Padrão de antecipação da dor",
+    title: "Você se prepara para a dor antes de ela chegar",
     text: "Você parece tentar se preparar para a rejeição antes mesmo de saber se ela realmente vai acontecer. Guarda o que sente, revisa o que pode ter feito de errado e começa a imaginar o pior antes de considerar outras possibilidades. Isso pode parecer uma tentativa de se proteger, mas também faz você viver parte da relação já se defendendo de uma dor que ainda nem chegou.",
     question:
       "Quantas vezes você já começou a se culpar ou se afastar por uma rejeição que ainda nem tinha acontecido?",
@@ -56,14 +52,14 @@ const questions: Question[] = [
     options: [
       { value: "A", label: "Estou em um relacionamento e, de modo geral, as coisas vão bem" },
       { value: "B", label: "Estou em um relacionamento, mas já penso em desistir" },
-      { value: "C", label: "Estou em um relacionamento, mas me sinto sozinho(a) dentro dele" },
-      { value: "D", label: "Estou solteiro(a) e não consigo manter uma relação por muito tempo" },
+      { value: "C", label: "Estou em um relacionamento, mas sinto solidão dentro dele" },
+      { value: "D", label: "Não estou em um relacionamento e não consigo manter uma relação por muito tempo" },
     ],
   },
   {
     name: "p1",
     prompt:
-      "Pensando na relação atual (ou na mais recente, se você está solteiro), quando o clima começa a piorar, o que você faz primeiro?",
+      "Pensando na relação atual (ou na mais recente, se você não está em um relacionamento), quando o clima começa a piorar, o que você faz primeiro?",
     options: [
       { value: "A", label: "Tento resolver na hora: pergunto, cobro explicação, corro atrás, mesmo que desgaste" },
       { value: "B", label: "Já considero terminar antes que a situação piore mais" },
@@ -89,7 +85,7 @@ const questions: Question[] = [
     options: [
       { value: "A", label: "Eu dei mais do que recebi, e demorei a perceber isso" },
       { value: "B", label: "Eu me envolvi rápido demais e me arrependi depois" },
-      { value: "C", label: "Escolhi alguém menos disponível do que eu estava disposto a ser" },
+      { value: "C", label: "Escolhi alguém menos disponível do que eu" },
       { value: "D", label: "Terminei (ou quis terminar) antes que a outra pessoa terminasse comigo" },
     ],
   },
@@ -251,7 +247,6 @@ export default function Quiz({
               <p className={styles.profileLine}>
                 {profileIntros[answers.profile] || ""}
               </p>
-              <p className={styles.resultTag}>{results[winner].tag}</p>
               <h3 className={styles.resultTitle}>{results[winner].title}</h3>
               <p className={styles.resultText}>{results[winner].text}</p>
               <div className={styles.resultQuestion}>
@@ -272,7 +267,7 @@ export default function Quiz({
                   isso.
                 </p>
                 <a href={pricingHref} className={styles.resultBtn}>
-                  Quero a leitura completa sobre o meu caso · R$147
+                  Quero minha leitura · R$147
                 </a>
               </div>
             </div>

@@ -34,6 +34,18 @@ const questions: { q: string; a: React.ReactNode }[] = [
     a: "Me conte em até 7 dias a partir do recebimento. Eu releio suas respostas e refaço os pontos necessários. Se ainda assim você não se reconhecer na leitura, devolvo o valor pago.",
   },
   {
+    q: "Como posso pagar?",
+    a: "No Pix ou no cartão, com parcelamento. O pagamento é único, sem assinatura, e o questionário é liberado depois da confirmação do pagamento.",
+  },
+  {
+    q: "Como e quando recebo a leitura?",
+    a: "Em até 48 horas depois de enviar suas respostas, por e-mail e em um link privado. Você guarda a leitura e pode reler quando quiser.",
+  },
+  {
+    q: "Como aciono a garantia de reconhecimento?",
+    a: "Me escreva em diegocirianipsicologo@gmail.com em até 7 dias a partir do recebimento. Eu releio suas respostas e refaço os pontos necessários. Se ainda assim você não se reconhecer na leitura, devolvo o valor pago.",
+  },
+  {
     q: "Como confirmo o seu registro no CRP?",
     a: "Meu registro é CRP 04/44668, e pode ser verificado diretamente no site do Conselho Regional de Psicologia.",
   },

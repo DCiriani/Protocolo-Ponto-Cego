@@ -1,3 +1,4 @@
+import Image from "next/image";
 import tokens from "./tokens.module.css";
 import styles from "./Hero.module.css";
 
@@ -46,6 +47,19 @@ export default function Hero({ promoActive = false }: HeroProps) {
               leitura individual em até 48h
             </>
           )}
+        </div>
+        <div className={styles.authorStrip} data-reveal>
+          <Image
+            src="/diego-ciriani.jpg"
+            alt="Diego Ciriani, psicólogo"
+            width={56}
+            height={56}
+            className={styles.authorPhoto}
+          />
+          <div>
+            <strong>Por Diego Ciriani</strong>
+            <span>Psicólogo · CRP 04/44668</span>
+          </div>
         </div>
         <div className={styles.tags} data-reveal>
           <span>

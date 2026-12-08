@@ -145,7 +145,11 @@ export default function Pricing({ promoActive = false }: PricingProps) {
             Se, ao ler sua análise, você sentir que ela poderia servir para
             qualquer pessoa, me conte em até 7 dias. Eu releio suas respostas e
             refaço os pontos necessários. Se ainda assim você não se reconhecer
-            na leitura, devolvo o valor pago.
+            na leitura, devolvo o valor pago. É só me escrever em{" "}
+            <a href="mailto:diegocirianipsicologo@gmail.com">
+              diegocirianipsicologo@gmail.com
+            </a>
+            .
           </p>
         </div>
       </div>
