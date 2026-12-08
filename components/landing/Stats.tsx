@@ -11,16 +11,12 @@ export default function Stats() {
             <span>anos de atuação clínica focada em relacionamentos</span>
           </div>
           <div className={styles.stat}>
-            <b>27,4 mil</b>
-            <span>seguidores no Instagram sobre relacionamentos</span>
+            <b>+100</b>
+            <span>análises Ponto Cego já entregues</span>
           </div>
           <div className={styles.stat}>
             <b>48h</b>
             <span>para a sua leitura chegar, escrita por mim</span>
-          </div>
-          <div className={styles.stat}>
-            <b>+100</b>
-            <span>análises Ponto Cego já entregues</span>
           </div>
         </div>
       </div>

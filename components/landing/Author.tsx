@@ -28,17 +28,15 @@ export default function Author() {
               Sou psicólogo clínico com atuação focada em relacionamentos. Há
               mais de uma década acompanho pessoas que querem entender por que
               alguns padrões continuam se repetindo em seus vínculos. Atendo em
-              consultório e online, em Uberaba, com atuação focada em
-              relacionamentos.
+              consultório e online, em Uberaba.
             </p>
             <p>
               Com o tempo, percebi que muitos conflitos não acontecem apenas por
               causa do que o outro fez. Eles também passam pela forma como você
               interpreta o que aconteceu, pelo lugar que costuma ocupar na
               relação e pelas maneiras que aprendeu a se proteger ao longo da
-              vida. Foi a partir dessa experiência clínica que desenvolvi o
-              Método Ponto Cego, a metodologia própria que uso em cada Análise
-              Ponto Cego.
+              vida. Foi a partir dessa experiência clínica que criei a estrutura
+              que uso em cada Análise Ponto Cego.
             </p>
             <p>
               Por isso, na Análise Ponto Cego, você não recebe um resultado
@@ -58,8 +56,8 @@ export default function Author() {
 
         <div className={styles.credentials} data-reveal>
           <p className={styles.creds}>
-            Psicólogo clínico · CRP 04/44668 · Atuação focada em relacionamentos ·
-            Atende em consultório e online, em Uberaba.
+            Psicólogo clínico · CRP 04/44668 · Atende em consultório e online,
+            em Uberaba.
           </p>
           <p className={styles.social}>
             Acompanhe conteúdo sobre relacionamentos e psicologia clínica no
@@ -76,7 +74,7 @@ export default function Author() {
 
         <div className={styles.ctaWrap} data-reveal>
           <a href="#planos" className={styles.cta}>
-            Quero minha análise
+            Quero minha leitura
           </a>
         </div>
       </div>

@@ -18,8 +18,8 @@ const questions: { q: string; a: React.ReactNode }[] = [
     q: "Isso substitui terapia?",
     a: (
       <>
-        Não. É a leitura de um recorte, feita uma vez, a partir do Método Ponto
-        Cego. Terapia é um processo com continuidade. Em muitas leituras eu
+        Não. É a leitura de um recorte, feita uma vez, a partir da estrutura da
+        Análise Ponto Cego. Terapia é um processo com continuidade. Em muitas leituras eu
         escrevo, com todas as letras, que o caso pede acompanhamento. Se for
         o seu caso, você pode <a href="/jornada?plano=leitura_devolutiva">agendar uma consulta comigo</a>.
       </>

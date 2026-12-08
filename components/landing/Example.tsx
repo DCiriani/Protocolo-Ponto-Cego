@@ -79,7 +79,7 @@ export default function Example() {
 
         <div className={styles.ctaWrap} data-reveal>
           <a href="#planos" className={styles.cta}>
-            Quero minha análise
+            Quero minha leitura
           </a>
         </div>
       </div>

@@ -7,7 +7,7 @@ export default function SiteHeader() {
         Ponto Cego<span>.</span>
       </div>
       <a href="#planos" className={styles.cta}>
-        Quero minha análise
+        Quero minha leitura
       </a>
     </header>
   );

@@ -2,12 +2,12 @@ import tokens from "./tokens.module.css";
 import styles from "./ForWhom.module.css";
 
 const yes: React.ReactNode[] = [
-  <>vive ciclos afetivos parecidos, com pessoas diferentes, e não entende por que <b>sempre chega no mesmo lugar</b></>,
-  <>carrega uma <b>experiência difícil (abandono, traição, uma relação marcante)</b> que parece influenciar toda relação nova</>,
-  <>tem <b>dificuldade em iniciar, manter ou se comprometer</b> com uma relação, mesmo quando quer</>,
-  <>sente que <b>sabota relações boas</b> antes delas darem certo</>,
-  <>ainda pensa bastante em uma pessoa específica e quer entender <b>o que esse padrão diz sobre essa relação</b></>,
-  <>quer entender a raiz do padrão antes de <b>repetir a mesma história outra vez</b></>,
+  <>cede para acabar a briga, mesmo quando foi você quem <b>se machucou</b></>,
+  <>guarda a mágoa para <b>não piorar o clima</b></>,
+  <>termina pedindo desculpa por <b>algo que te machucou</b></>,
+  <>sente que, se falar o que sente, a outra pessoa <b>vira o jogo</b></>,
+  <>percebe esse padrão se repetindo, <b>mesmo quando a pessoa muda</b></>,
+  <>percebe esse mesmo papel voltando, <b>mesmo fora de um relacionamento</b></>,
 ];
 
 const no: React.ReactNode[] = [
@@ -24,7 +24,7 @@ export default function ForWhom() {
           Para quem é
         </div>
         <h2 className={styles.title} data-reveal>
-          Esta leitura foi pensada para um tipo específico de dificuldade.
+          Esta leitura foi pensada para quem vive este ciclo.
         </h2>
         <div className={styles.grid}>
           <div className={`${styles.whom} ${styles.yes}`} data-reveal>

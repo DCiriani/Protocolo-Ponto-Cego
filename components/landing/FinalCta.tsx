@@ -16,7 +16,7 @@ export default function FinalCta({ promoActive = false }: FinalCtaProps) {
             mudar. Doze minutos respondendo. Sua análise em até 48h.
           </p>
           <a href="#planos" className={styles.btn}>
-            Quero enxergar meu padrão
+            Quero minha leitura
           </a>
           <div className={styles.micro}>
             {promoActive
@@ -45,8 +45,8 @@ export default function FinalCta({ promoActive = false }: FinalCtaProps) {
       <div className={styles.sticky}>
         <a href="#planos" className={styles.stickyBtn}>
           {promoActive
-            ? "Leitura com 20% de desconto · R$117,60"
-            : "Descobrir meu padrão · R$147"}
+            ? "Quero minha leitura · R$117,60"
+            : "Quero minha leitura · R$147"}
         </a>
       </div>
     </>

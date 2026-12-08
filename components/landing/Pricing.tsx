@@ -111,7 +111,7 @@ export default function Pricing({ promoActive = false }: PricingProps) {
               ))}
             </ul>
             <a href={leituraHref} className={styles.btn}>
-              Começar a responder
+              Quero minha leitura
             </a>
           </div>
 

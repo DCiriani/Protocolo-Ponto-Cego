@@ -37,7 +37,8 @@ export default function Hero({ promoActive = false }: HeroProps) {
         <div className={styles.price} data-reveal>
           {promoActive ? (
             <>
-              Benefício liberado: <b>20% de desconto na Leitura Ponto Cego</b>
+              <b>R$ 117,60</b> · pagamento único · questionário de 12 minutos ·
+              leitura individual em até 48h
             </>
           ) : (
             <>
