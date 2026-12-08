@@ -26,7 +26,29 @@ export const metadata: Metadata = {
   },
 };
 
-export default function AvaliacaoPage() {
+type AvaliacaoPageProps = {
+  searchParams: Promise<{
+    origem?: string | string[];
+    utm_source?: string | string[];
+  }>;
+};
+
+export default async function AvaliacaoPage({
+  searchParams,
+}: AvaliacaoPageProps) {
+  const params = await searchParams;
+  const origemValue = Array.isArray(params.origem)
+    ? params.origem[0]
+    : params.origem;
+  const utmSourceValue = Array.isArray(params.utm_source)
+    ? params.utm_source[0]
+    : params.utm_source;
+  const source = origemValue || utmSourceValue || "direto";
+  const pricingHref =
+    source === "direto"
+      ? "/#planos"
+      : `/?origem=${encodeURIComponent(source)}#planos`;
+
   return (
     <main className={styles.main}>
       <FunnelTracker event="avaliacao_view" />
@@ -37,7 +59,7 @@ export default function AvaliacaoPage() {
       </header>
 
       <div className={styles.content}>
-        <Quiz pricingHref="/#planos" />
+        <Quiz pricingHref={pricingHref} source={source} />
       </div>
 
       <Reveal />
