@@ -27,9 +27,9 @@ export default function Author() {
             <p>
               Sou psicólogo clínico com atuação focada em relacionamentos. Há
               mais de uma década acompanho pessoas que querem entender por que
-              alguns padrões continuam se repetindo em seus vínculos, e hoje sou
-              uma referência em Uberaba para quem busca esse tipo de trabalho
-              clínico.
+              alguns padrões continuam se repetindo em seus vínculos. Atendo em
+              consultório e online, em Uberaba, com atuação focada em
+              relacionamentos.
             </p>
             <p>
               Com o tempo, percebi que muitos conflitos não acontecem apenas por
