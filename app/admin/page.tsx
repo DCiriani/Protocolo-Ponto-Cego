@@ -85,6 +85,41 @@ async function countQuizCompletions(start?: Date, end?: Date) {
   return count ?? 0;
 }
 
+type FunnelRow = {
+  event: string;
+  anonymous_id: string | null;
+  order_id: string | null;
+};
+
+async function getFunnelRows(start: Date, end: Date) {
+  const { data, error } = await supabaseAdmin
+    .from("funnel_events")
+    .select("event, anonymous_id, order_id")
+    .gte("created_at", start.toISOString())
+    .lt("created_at", end.toISOString())
+    .limit(10000);
+
+  if (error) {
+    console.error("Funnel analytics error:", error);
+    return { rows: [] as FunnelRow[], error: true };
+  }
+
+  return { rows: (data ?? []) as FunnelRow[], error: false };
+}
+
+function countFunnelStep(rows: FunnelRow[], event: string) {
+  const ids = new Set<string>();
+
+  rows
+    .filter((row) => row.event === event)
+    .forEach((row) => {
+      const id = row.anonymous_id || row.order_id;
+      if (id) ids.add(id);
+    });
+
+  return ids.size;
+}
+
 function getDeliveryLabel(submission: Submission) {
   if (submission.delivery_viewed_at) {
     return {
@@ -157,6 +192,7 @@ export default async function AdminPage() {
     countQuizCompletions(monthStart, tomorrowStart),
     countQuizCompletions(),
   ]);
+  const funnel = await getFunnelRows(sevenDaysStart, tomorrowStart);
 
   const { data, error } = submissionsResult;
 
@@ -165,6 +201,31 @@ export default async function AdminPage() {
   }
 
   const submissions = (data ?? []) as Submission[];
+  const funnelSteps = [
+    { event: "landing_view", label: "Visitaram a página" },
+    { event: "cta_planos_click", label: "Clicaram para ver planos" },
+    { event: "plan_click", label: "Escolheram um plano" },
+    { event: "checkout_start", label: "Abriram o cadastro" },
+    { event: "checkout_redirect", label: "Foram para o pagamento" },
+    { event: "purchase_approved", label: "Compraram" },
+  ].map((step, index, steps) => {
+    const value = countFunnelStep(funnel.rows, step.event);
+    const previous =
+      index === 0 ? null : countFunnelStep(funnel.rows, steps[index - 1].event);
+    const conversion =
+      previous && previous > 0
+        ? `${Math.round((value / previous) * 100)}% da etapa anterior`
+        : null;
+    return { ...step, value, conversion };
+  });
+  const quizFunnelSteps = [
+    { event: "avaliacao_view", label: "Abriram a avaliação" },
+    { event: "quiz_start", label: "Começaram a avaliação" },
+    { event: "quiz_complete", label: "Terminaram a avaliação" },
+  ].map((step) => ({
+    ...step,
+    value: countFunnelStep(funnel.rows, step.event),
+  }));
   const quizMetrics = [
     { label: "Hoje", value: todayCount },
     { label: "Ontem", value: yesterdayCount },
@@ -212,6 +273,73 @@ export default async function AdminPage() {
             </Link>
           </div>
         </div>
+
+        <section className="mb-12">
+          <div className="mb-6">
+            <span className="mb-3 block text-xs uppercase tracking-[0.3em] text-[#C08552]">
+              Funil · últimos 7 dias
+            </span>
+            <h2
+              className="text-2xl text-white md:text-3xl"
+              style={{
+                fontFamily: "var(--font-fraunces), Georgia, serif",
+                fontWeight: 500,
+              }}
+            >
+              Da visita à compra
+            </h2>
+          </div>
+
+          {funnel.error ? (
+            <div className="rounded-2xl border border-amber-500/20 bg-amber-500/5 p-5 text-sm leading-6 text-amber-200">
+              A tabela de eventos do funil ainda não foi criada no Supabase.
+              Rode a migração 20261208180000_funnel_events.sql para começar a
+              medir.
+            </div>
+          ) : (
+            <>
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {funnelSteps.map((step) => (
+                  <div
+                    key={step.event}
+                    className="rounded-2xl border border-white/10 bg-white/[0.04] p-5"
+                  >
+                    <span className="block text-xs uppercase tracking-[0.2em] text-[#8E9BA7]">
+                      {step.label}
+                    </span>
+                    <strong className="mt-3 block text-3xl font-semibold text-[#EDEAE3]">
+                      {step.value}
+                    </strong>
+                    {step.conversion && (
+                      <span className="mt-2 block text-xs text-[#7E8A96]">
+                        {step.conversion}
+                      </span>
+                    )}
+                  </div>
+                ))}
+              </div>
+              <div className="mt-4 grid gap-4 sm:grid-cols-3">
+                {quizFunnelSteps.map((step) => (
+                  <div
+                    key={step.event}
+                    className="rounded-2xl border border-white/10 bg-white/[0.04] p-5"
+                  >
+                    <span className="block text-xs uppercase tracking-[0.2em] text-[#8E9BA7]">
+                      {step.label}
+                    </span>
+                    <strong className="mt-3 block text-3xl font-semibold text-[#EDEAE3]">
+                      {step.value}
+                    </strong>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-4 text-xs leading-5 text-[#7E8A96]">
+                Contagem anônima por navegador nos últimos 7 dias. Compras são
+                contadas por pedido aprovado.
+              </p>
+            </>
+          )}
+        </section>
 
         <section className="mb-12">
           <div className="mb-6">

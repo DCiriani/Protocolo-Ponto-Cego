@@ -26,7 +26,7 @@ export default function PrivacyPolicyPage() {
         </h1>
 
         <p className="mt-8 text-sm leading-7 text-zinc-500">
-          Última atualização: 01/07/2026
+          Última atualização: 08/12/2026
         </p>
 
         <div className="mt-14 space-y-10 text-base leading-8 text-zinc-300">
@@ -57,6 +57,10 @@ export default function PrivacyPolicyPage() {
               <li>informações de pagamento e status da compra;</li>
               <li>respostas fornecidas na Jornada Ponto Cego;</li>
               <li>registros técnicos necessários para funcionamento do site;</li>
+              <li>
+                registros anônimos de navegação e cliques, com identificador
+                aleatório do navegador, para medir o funcionamento da página;
+              </li>
               <li>data de envio da Jornada e data de acesso à leitura.</li>
             </ul>
           </section>
@@ -74,6 +78,7 @@ export default function PrivacyPolicyPage() {
               <li>elaborar sua Leitura Ponto Cego;</li>
               <li>enviar e-mails relacionados à Jornada e à entrega da leitura;</li>
               <li>organizar internamente o status da análise;</li>
+              <li>entender, de forma anônima, onde as pessoas param no caminho de compra;</li>
               <li>cumprir obrigações legais, quando aplicável.</li>
             </ul>
           </section>

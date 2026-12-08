@@ -6,7 +6,7 @@ export default function SiteHeader() {
       <div className={styles.brand}>
         Ponto Cego<span>.</span>
       </div>
-      <a href="#planos" className={styles.cta}>
+      <a href="#planos" className={styles.cta} data-funnel-event="cta_planos_click" data-funnel-location="header">
         Quero minha leitura
       </a>
     </header>

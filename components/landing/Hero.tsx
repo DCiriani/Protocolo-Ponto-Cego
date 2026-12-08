@@ -22,7 +22,7 @@ export default function Hero({ promoActive = false }: HeroProps) {
           pessoalmente, qual padrão se repete nos seus relacionamentos, por que
           ele acontece e por onde começar a sair dele.
         </p>
-        <a href="#planos" className={`${styles.btn} ${styles.big}`} data-reveal>
+        <a href="#planos" className={`${styles.btn} ${styles.big}`} data-reveal data-funnel-event="cta_planos_click" data-funnel-location="hero">
           Quero minha leitura
           <svg
             width="18"

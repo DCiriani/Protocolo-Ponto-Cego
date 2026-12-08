@@ -15,6 +15,7 @@ import Faq from "@/components/landing/Faq";
 import FinalCta from "@/components/landing/FinalCta";
 import Reveal from "@/components/landing/Reveal";
 import PromoScrollToPlans from "@/components/landing/PromoScrollToPlans";
+import FunnelTracker from "@/components/landing/FunnelTracker";
 import { isPonto20Coupon } from "@/lib/promotions";
 
 type HomeProps = {
@@ -41,6 +42,7 @@ export default async function Home({ searchParams }: HomeProps) {
 
   return (
     <main>
+      <FunnelTracker event="landing_view" />
       {promoActive && <PromoScrollToPlans />}
       <SiteHeader />
       <Hero promoActive={promoActive} />

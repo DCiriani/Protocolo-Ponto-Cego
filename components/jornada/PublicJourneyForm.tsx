@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { publicSteps } from "@/lib/jornada/publicSteps";
 import type { PublicAnswers, Step } from "@/lib/jornada/types";
+import { trackFunnelEvent } from "@/lib/funnel";
 
 const storageKey = "ponto-cego-jornada-public-v1";
 
@@ -40,6 +41,14 @@ export default function PublicJourneyForm() {
   const progress = useMemo(() => {
     return Math.round(((currentIndex + 1) / totalSteps) * 100);
   }, [currentIndex, totalSteps]);
+
+  useEffect(() => {
+    trackFunnelEvent("checkout_start", {
+      plan: plano,
+      coupon: cupom?.toUpperCase() === "PONTO20",
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- registra uma vez ao abrir
+  }, []);
 
   useEffect(() => {
     const saved = window.localStorage.getItem(storageKey);
@@ -140,6 +149,10 @@ export default function PublicJourneyForm() {
       );
     }
 
+    trackFunnelEvent("checkout_redirect", {
+      plan: plano,
+      coupon: cupom?.toUpperCase() === "PONTO20",
+    });
     window.location.href = result.checkoutUrl as string;
   }
 

@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import tokens from "./tokens.module.css";
+import { getFunnelAnonymousId, trackFunnelEvent } from "@/lib/funnel";
 import styles from "./Quiz.module.css";
 
 type Letter = "A" | "B" | "C" | "D";
@@ -100,16 +101,8 @@ const questions: Question[] = [
   },
 ];
 
-const anonymousIdKey = "ponto-cego-quiz-anonymous-id-v1";
-
 function getAnonymousId() {
-  const saved = window.localStorage.getItem(anonymousIdKey);
-
-  if (saved) return saved;
-
-  const id = crypto.randomUUID();
-  window.localStorage.setItem(anonymousIdKey, id);
-  return id;
+  return getFunnelAnonymousId();
 }
 
 export default function Quiz({
@@ -129,10 +122,14 @@ export default function Quiz({
   const isLast = current === total - 1;
 
   function pick(value: Letter) {
+    if (Object.keys(answers).length === 0) {
+      trackFunnelEvent("quiz_start", { source });
+    }
     setAnswers((prev) => ({ ...prev, [q.name]: value }));
   }
 
   async function registerCompletion() {
+    trackFunnelEvent("quiz_complete", { source });
     try {
       const anonymousId = getAnonymousId();
 
@@ -258,7 +255,7 @@ export default function Quiz({
                   que você faz sem perceber para mantê-lo e por onde começar a
                   agir diferente.
                 </p>
-                <a href={pricingHref} className={styles.resultBtn}>
+                <a href={pricingHref} className={styles.resultBtn} data-funnel-event="cta_planos_click" data-funnel-location="resultado_avaliacao">
                   Quero minha leitura · R$147
                 </a>
               </div>

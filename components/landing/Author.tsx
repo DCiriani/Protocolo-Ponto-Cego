@@ -73,7 +73,7 @@ export default function Author() {
         </div>
 
         <div className={styles.ctaWrap} data-reveal>
-          <a href="#planos" className={styles.cta}>
+          <a href="#planos" className={styles.cta} data-funnel-event="cta_planos_click" data-funnel-location="autor">
             Quero minha leitura
           </a>
         </div>

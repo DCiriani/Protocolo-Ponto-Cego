@@ -31,7 +31,7 @@ export async function POST(request: Request) {
     // Busca o pedido correspondente
     const { data: order, error: orderError } = await supabaseAdmin
       .from("checkout_orders")
-      .select("id, name, email, payment_status, jornada_email_sent_at")
+      .select("id, name, email, payment_status, jornada_email_sent_at, plan")
       .eq("id", orderNsu)
       .maybeSingle();
 
@@ -60,6 +60,21 @@ export async function POST(request: Request) {
         updated_at: new Date().toISOString(),
       })
       .eq("id", order.id);
+
+    if (!orderUpdateError && order.payment_status !== "approved") {
+      const { error: funnelError } = await supabaseAdmin
+        .from("funnel_events")
+        .insert({
+          event: "purchase_approved",
+          order_id: order.id,
+          plan: order.plan ?? null,
+          path: "/api/infinitepay/webhook",
+        });
+
+      if (funnelError) {
+        console.error("Funnel purchase event error:", funnelError);
+      }
+    }
 
     if (orderUpdateError) {
       console.error("Checkout order update error:", orderUpdateError);

@@ -110,7 +110,7 @@ export default function Pricing({ promoActive = false }: PricingProps) {
                 <li key={item}>{item}</li>
               ))}
             </ul>
-            <a href={leituraHref} className={styles.btn}>
+            <a href={leituraHref} className={styles.btn} data-funnel-event="plan_click" data-funnel-location="planos" data-funnel-plan="leitura">
               Quero minha leitura
             </a>
           </div>
@@ -133,7 +133,7 @@ export default function Pricing({ promoActive = false }: PricingProps) {
                 <li key={item}>{item}</li>
               ))}
             </ul>
-            <a href="/jornada?plano=leitura_devolutiva" className={styles.btn}>
+            <a href="/jornada?plano=leitura_devolutiva" className={styles.btn} data-funnel-event="plan_click" data-funnel-location="planos" data-funnel-plan="leitura_devolutiva">
               Quero leitura + encontro
             </a>
           </div>

@@ -15,7 +15,7 @@ export default function FinalCta({ promoActive = false }: FinalCtaProps) {
             Precisa de alguém mostrando o que você não vê e por onde começar a
             mudar. Doze minutos respondendo. Sua análise em até 48h.
           </p>
-          <a href="#planos" className={styles.btn}>
+          <a href="#planos" className={styles.btn} data-funnel-event="cta_planos_click" data-funnel-location="final">
             Quero minha leitura
           </a>
           <div className={styles.micro}>
@@ -43,7 +43,7 @@ export default function FinalCta({ promoActive = false }: FinalCtaProps) {
       </footer>
 
       <div className={styles.sticky}>
-        <a href="#planos" className={styles.stickyBtn}>
+        <a href="#planos" className={styles.stickyBtn} data-funnel-event="cta_planos_click" data-funnel-location="fixo">
           {promoActive
             ? "Quero minha leitura · R$117,60"
             : "Quero minha leitura · R$147"}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Quiz from "@/components/landing/Quiz";
 import Reveal from "@/components/landing/Reveal";
+import FunnelTracker from "@/components/landing/FunnelTracker";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -28,6 +29,7 @@ export const metadata: Metadata = {
 export default function AvaliacaoPage() {
   return (
     <main className={styles.main}>
+      <FunnelTracker event="avaliacao_view" />
       <header className={styles.header}>
         <Link href="/" className={styles.brand}>
           Ponto Cego<span>.</span>

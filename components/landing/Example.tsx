@@ -78,7 +78,7 @@ export default function Example() {
         </div>
 
         <div className={styles.ctaWrap} data-reveal>
-          <a href="#planos" className={styles.cta}>
+          <a href="#planos" className={styles.cta} data-funnel-event="cta_planos_click" data-funnel-location="exemplo">
             Quero minha leitura
           </a>
         </div>
