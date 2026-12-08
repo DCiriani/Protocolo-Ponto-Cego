@@ -38,9 +38,8 @@ const leituraItems = [
 
 const devolutivaItems = [
   "Tudo o que está na Leitura Ponto Cego",
-  "1 consulta individual de 60 min, por vídeo",
-  "Aprofundamento com espaço para suas perguntas",
-  "Agenda prioritária: contato no mesmo dia",
+  "1 encontro individual de 60 min, por vídeo",
+  "Espaço para aprofundar sua leitura e tirar suas perguntas",
   "Atendimento comigo, sem repasse a terceiros",
 ];
 
@@ -85,11 +84,6 @@ export default function Pricing({ promoActive = false }: PricingProps) {
           </ul>
         </div>
 
-        <p className={styles.scarcity} data-reveal>
-          A Análise Ponto Cego continua com o valor de lançamento por enquanto.
-          Essa condição poderá ser reajustada a qualquer momento.
-        </p>
-
         <div className={styles.plans}>
           <div className={styles.plan} data-reveal>
             {promoActive && <div className={styles.promoBadge}>20% aplicado</div>}
@@ -99,7 +93,7 @@ export default function Pricing({ promoActive = false }: PricingProps) {
               próximos passos.
             </div>
             <div className={styles.price}>
-              <span className={styles.old}>{promoActive ? "R$147" : "R$299"}</span>
+              {promoActive && <span className={styles.old}>R$147</span>}
               <span className={styles.now}>{promoActive ? "R$117,60" : "R$147"}</span>
             </div>
             <div className={styles.installment}>
@@ -121,40 +115,37 @@ export default function Pricing({ promoActive = false }: PricingProps) {
             </a>
           </div>
 
-          <div className={`${styles.plan} ${styles.featured}`} data-reveal>
-            <div className={styles.badge}>Experiência completa</div>
-            <h3>Leitura + Encontro individual</h3>
+          <div className={styles.plan} data-reveal>
+            <h3>Quer conversar depois de ler?</h3>
             <div className={styles.tagline}>
-              Você recebe a leitura por escrito e senta comigo, ao vivo, para
-              aprofundar o seu caso.
+              Você pode acrescentar um encontro individual de 60 minutos, por
+              vídeo, para aprofundar sua leitura comigo.
             </div>
             <div className={styles.price}>
-              <span className={styles.old}>R$999</span>
               <span className={styles.now}>R$497</span>
             </div>
             <div className={styles.installment}>ou 12x de R$41,42</div>
-            <div className={styles.oneoff}>pagamento único · sem assinatura</div>
+            <div className={styles.oneoff}>
+              leitura + encontro · pagamento único · sem assinatura
+            </div>
             <ul>
               {devolutivaItems.map((item) => (
                 <li key={item}>{item}</li>
               ))}
             </ul>
-            <a
-              href="/jornada?plano=leitura_devolutiva"
-              className={`${styles.btn} ${styles.gold}`}
-            >
-              Quero a experiência completa
+            <a href="/jornada?plano=leitura_devolutiva" className={styles.btn}>
+              Quero leitura + encontro
             </a>
-            <div className={styles.vagas}>⚠ Vagas limitadas por semana</div>
           </div>
         </div>
 
         <div className={styles.guarantee} data-reveal>
-          <h3>Garantia de clareza</h3>
+          <h3>Garantia de reconhecimento</h3>
           <p>
-            Se algum ponto da leitura não fizer sentido para você, me conta em
-            até 7 dias. Eu releio o que você escreveu e faço um ajuste de
-            clareza, sem custo.
+            Se, ao ler sua análise, você sentir que ela poderia servir para
+            qualquer pessoa, me conte em até 7 dias. Eu releio suas respostas e
+            refaço os pontos necessários. Se ainda assim você não se reconhecer
+            na leitura, devolvo o valor pago.
           </p>
         </div>
       </div>

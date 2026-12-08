@@ -182,15 +182,15 @@ export default function Quiz({
     <section className={styles.section} id="quiz">
       <div className={tokens.wrap}>
         <div className={tokens.eyebrow} data-reveal>
-          Avaliação preliminar
+          Avaliação gratuita
         </div>
         <h2 className={styles.title} data-reveal>
-          Qual é o padrão por trás das suas brigas, términos ou dificuldade em
-          manter um relacionamento?
+          Ainda não sabe se faz sentido para você?
         </h2>
         <p className={styles.lede} data-reveal>
-          São 5 perguntas objetivas, leva menos de 2 minutos, e o resultado te dá
-          uma primeira orientação sobre o padrão em questão.
+          Responda 5 perguntas em menos de 2 minutos e receba uma primeira
+          orientação sobre o padrão que pode estar se repetindo. É uma triagem
+          inicial, não substitui a leitura individual.
         </p>
 
         <div className={styles.card} data-reveal>

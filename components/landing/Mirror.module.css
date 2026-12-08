@@ -19,14 +19,8 @@
 }
 
 .cols {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
-}
-@media (max-width: 720px) {
-  .cols {
-    grid-template-columns: 1fr;
-  }
+  max-width: 640px;
+  margin: 36px auto 0;
 }
 
 .card {
@@ -79,4 +73,12 @@
 }
 .turn b {
   color: #2e6688;
+}
+
+.note {
+  text-align: center;
+  max-width: 560px;
+  margin: 18px auto 0;
+  font-size: 14.5px;
+  color: #52625d;
 }

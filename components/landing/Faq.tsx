@@ -31,7 +31,7 @@ const questions: { q: string; a: React.ReactNode }[] = [
   },
   {
     q: "E se eu não me identificar com o que você escrever?",
-    a: "Me conta em até 7 dias a partir do recebimento. Eu releio o que você escreveu e faço um ajuste pontual de clareza sobre o que já foi entregue, sem custo.",
+    a: "Me conte em até 7 dias a partir do recebimento. Eu releio suas respostas e refaço os pontos necessários. Se ainda assim você não se reconhecer na leitura, devolvo o valor pago.",
   },
   {
     q: "Como confirmo o seu registro no CRP?",

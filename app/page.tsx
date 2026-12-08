@@ -52,8 +52,8 @@ export default async function Home({ searchParams }: HomeProps) {
       <Example />
       <Steps />
       <Testimonials />
-      <Quiz source={quizSource} />
       <Pricing promoActive={promoActive} />
+      <Quiz source={quizSource} />
       <ForWhom />
       <Faq />
       <FinalCta promoActive={promoActive} />
