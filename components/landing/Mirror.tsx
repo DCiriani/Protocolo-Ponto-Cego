@@ -50,7 +50,7 @@ export default function Mirror() {
           Isso não é falta de sorte. É um comportamento que pode ser{" "}
           <b>identificado, entendido e mudado</b>, esteja você solteiro(a) ou em
           um relacionamento. É esse padrão que a Análise Ponto Cego coloca no
-          papel, com precisão clínica.
+          papel, a partir das suas próprias respostas.
         </p>
       </div>
     </section>

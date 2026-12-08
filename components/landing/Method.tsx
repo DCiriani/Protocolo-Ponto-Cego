@@ -16,8 +16,8 @@ export default function Method() {
           O método
         </div>
         <h2 className={styles.title} data-reveal>
-          A Análise Ponto Cego segue o Método Ponto Cego, que desenvolvi ao longo
-          de mais de uma década de prática clínica.
+          A Análise Ponto Cego segue uma estrutura que desenvolvi ao longo de
+          mais de uma década de prática clínica.
         </h2>
         <p className={styles.lede} data-reveal>
           Você responde a sete etapas construídas a partir dessa metodologia: não
