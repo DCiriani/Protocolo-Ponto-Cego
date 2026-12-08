@@ -24,7 +24,7 @@ export default function Method() {
           sobre como você se define, são situações, e você diz o que faria. A
           partir dessas respostas, eu leio pessoalmente cada uma e escrevo, do
           zero, sua leitura em seis partes, sobre o seu caso específico,{" "}
-          <b>seguindo a mesma estrutura clínica que uso desde que criei o método.</b>
+          <b>seguindo a estrutura que criei para essa leitura.</b>
         </p>
 
         <div className={styles.negations} data-reveal>

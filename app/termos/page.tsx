@@ -25,7 +25,7 @@ export default function TermsPage() {
         </h1>
 
         <p className="mt-8 text-sm leading-7 text-zinc-500">
-          Última atualização: 01/07/2026
+          Última atualização: 08/12/2026
         </p>
 
         <div className="mt-14 space-y-10 text-base leading-8 text-zinc-300">
@@ -97,10 +97,10 @@ export default function TermsPage() {
             </h2>
 
             <p>
-              O prazo de elaboração da Leitura Ponto Cego pode variar conforme
-              volume de demandas, complexidade das respostas e organização
-              interna. Quando a leitura estiver pronta, o link de acesso será
-              enviado ao e-mail informado no checkout.
+              A Leitura Ponto Cego é entregue em até 48 horas, contadas a
+              partir do envio das respostas da Jornada. Quando a leitura
+              estiver pronta, o link de acesso será enviado ao e-mail informado
+              no checkout.
             </p>
           </section>
 
@@ -123,6 +123,14 @@ export default function TermsPage() {
             </h2>
 
             <p>
+              Garantia de reconhecimento: se, ao ler sua análise, você sentir
+              que ela poderia servir para qualquer pessoa, solicite pelo e-mail
+              abaixo em até 7 dias a partir do recebimento. Diego relê suas
+              respostas e refaz os pontos necessários. Se ainda assim você não
+              se reconhecer na leitura, o valor pago é devolvido.
+            </p>
+
+            <p className="mt-4">
               Solicitações relacionadas a cancelamento, reembolso ou problemas
               com pagamento devem ser enviadas para:
             </p>
@@ -132,9 +140,10 @@ export default function TermsPage() {
             </p>
 
             <p className="mt-4">
-              Cada solicitação será analisada considerando o estágio de entrega
-              do produto, se a Jornada já foi preenchida e se a leitura já foi
-              elaborada ou disponibilizada.
+              Fora da garantia de reconhecimento, cada solicitação será
+              analisada considerando o estágio de entrega do produto, se a
+              Jornada já foi preenchida e se a leitura já foi elaborada ou
+              disponibilizada.
             </p>
           </section>
 

@@ -52,7 +52,7 @@ export default function Hero({ promoActive = false }: HeroProps) {
             <Check /> 100% individual
           </span>
           <span>
-            <Check /> Escrita por mim, sem IA
+            <Check /> Escrita pessoalmente por mim
           </span>
           <span>
             <Check /> 1.400 a 2.000 palavras

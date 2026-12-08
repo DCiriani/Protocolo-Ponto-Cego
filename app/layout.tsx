@@ -15,9 +15,32 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Ponto Cego",
+  metadataBase: new URL("https://pontocego.psicologodiegociriani.com.br"),
+  title: "Análise Ponto Cego — por que você pede desculpa pelo que te machucou?",
   description:
-    "Análise clínica personalizada para ajudar você a enxergar os padrões que influenciam seus relacionamentos.",
+    "Leitura escrita pessoalmente por Diego Ciriani, psicólogo, a partir das suas respostas. Entenda qual padrão se repete nos seus relacionamentos e por onde começar a sair dele. Entrega em até 48h.",
+  openGraph: {
+    title: "Análise Ponto Cego — por que você pede desculpa pelo que te machucou?",
+    description:
+      "Leitura escrita pessoalmente por Diego Ciriani, psicólogo, a partir das suas respostas. Entrega em até 48h.",
+    url: "https://pontocego.psicologodiegociriani.com.br/",
+    siteName: "Análise Ponto Cego",
+    locale: "pt_BR",
+    type: "website",
+    images: [
+      {
+        url: "/diego-ciriani.jpg",
+        alt: "Diego Ciriani, psicólogo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Análise Ponto Cego — por que você pede desculpa pelo que te machucou?",
+    description:
+      "Leitura escrita pessoalmente por Diego Ciriani, psicólogo, a partir das suas respostas. Entrega em até 48h.",
+    images: ["/diego-ciriani.jpg"],
+  },
 };
 
 export const viewport: Viewport = {

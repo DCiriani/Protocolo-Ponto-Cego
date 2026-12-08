@@ -4,11 +4,11 @@ import { PONTO20_CODE } from "@/lib/promotions";
 
 const included = [
   {
-    title: "Um questionário clínico",
+    title: "Um questionário guiado",
     text: "Construído a partir de casos reais da minha prática, não de perguntas genéricas de teste online.",
   },
   {
-    title: "Reconhecimento imediato do seu padrão",
+    title: "Você se reconhece nas suas cenas",
     text: "Ao ler, você vai se ver nas cenas e nas frases citadas, escritas a partir das suas próprias respostas, não em descrições genéricas de personalidade.",
   },
   {
