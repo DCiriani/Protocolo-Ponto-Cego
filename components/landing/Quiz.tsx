@@ -253,16 +253,10 @@ export default function Quiz({
               </div>
               <div className={styles.resultCta}>
                 <p>
-                  Essa avaliação consegue apontar uma direção, mas não consegue
-                  entender por que isso acontece justamente com você. A leitura
-                  completa aprofunda os gatilhos, o que você pode estar fazendo
-                  sem perceber para manter esse padrão, o impacto disso nas suas
-                  relações e por onde começar a agir diferente.
-                </p>
-                <p>
-                  A leitura completa tenta entender por que esse padrão continua
-                  se repetindo justamente na sua história e como começar a mudar
-                  isso.
+                  Essa avaliação aponta uma direção. A leitura completa mostra
+                  por que esse padrão se repete justamente na sua história, o
+                  que você faz sem perceber para mantê-lo e por onde começar a
+                  agir diferente.
                 </p>
                 <a href={pricingHref} className={styles.resultBtn}>
                   Quero minha leitura · R$147
